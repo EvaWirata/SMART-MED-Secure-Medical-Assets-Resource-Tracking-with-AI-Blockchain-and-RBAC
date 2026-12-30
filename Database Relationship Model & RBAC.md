@@ -8,9 +8,7 @@ The secure medical asset database consists of 6 tables of W_Medicines, Medical_D
 The Database Relationship Model refers to the structure in which data is stored in a database, and how different data elements (or entities) are related to one another. It is a conceptual framework used to organize and define relationships between tables in a database. The relationships in a database model are critical for establishing how data interacts and is interconnected.
 
 
-## **RBAC (Role-Based Access Control)**
 
-RBAC (Role-Based Access Control) is a method of restricting system access to authorized users based on their roles within an organization. In RBAC, access rights are assigned to roles, and roles are assigned to users. Users then acquire permissions based on their roles, ensuring that they can only access the resources they need for their job functions.
 
 
 
